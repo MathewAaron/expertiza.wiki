@@ -1,0 +1,35 @@
+__TOC__
+
+== Relevant links ==
+
+== About Expertiza ==
+[http://expertiza.ncsu.edu/ Expertiza] is an open source project based on [http://rubyonrails.org/ Ruby on Rails] framework.  It is a web based program that allows instructors to create and update/edit assignments/tasks, and then assigns them to students.  Students then can submit, edit, and update their assignments, as well as peer review other student's assignments.
+
+== Problem statement and background == 
+There are many files related to teams that don’t have enough tests: teams_controller, teams_users_controller, student_teams_controller, join_team_requests_controller, and advertise_for_partner_controller.  They all need essentially the same kind of fixtures or mocks to enable testing: A team that is created, a couple of students that can be added to the team, an invitation that can be sent from one student to another student to join a particular team
+
+== Approach Chosen & Why? ==
+In this project we have first identified all the set of scenarios related to team controllers. Each of the scenarios are identified as mentioned above and has been subdivided into a number of ways in which it can be realized. This will ensure that code is robust to any kind of unexpected changes and that the functionality will not be broken when deployed in production. 
+We have chosen to bring about this robustness of test by writing unit test and functional tests using RSpec and Capybara respectively. Unit Tests will ensure that the particular functionality is being tested in a isolated setup which would even include the edge cases whereas the functional tests will ensure that this teams feature is in resonance with the other features and works coherently.
+
+== Implementation ==
+
+= teams_controller.rb =
+
+= teams_users_controller.rb =
+
+= student_teams_controller.rb =
+
+= join_team_requests_controller.rb =
+
+= advertise_partner_controller.rb =
+Scenario 1: Creating new advertisement for partners.
+# We set the advertise_for_partner : True , comments_for_advertisement[param] when the user wants to set a new advertisement for partners in AssignmentTeam model. 
+
+Scenario 2: Updating the advertisement.
+# We set the comments_for_advertisement[param] when the user wants to set a new advertisement for partners in AssignmentTeam model. 
+# EScenario 3: Remove the advertisement.
+# We set the advertise_for_partner : False , comments_for_advertisement : nil when the user wants to set a new advertisement for partners in AssignmentTeam model. 
+
+
+
