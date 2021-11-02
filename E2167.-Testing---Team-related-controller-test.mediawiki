@@ -28,8 +28,12 @@ Scenario 1: Creating new advertisement for partners.
 
 Scenario 2: Updating the advertisement.
 # We set the comments_for_advertisement[param] when the user wants to set a new advertisement for partners in AssignmentTeam model. 
-# EScenario 3: Remove the advertisement.
-# We set the advertise_for_partner : False , comments_for_advertisement : nil when the user wants to set a new advertisement for partners in AssignmentTeam model. 
+# Update Unsuccessful : If there is an error during update then the following error message is thrown "An error occurred and your advertisement was not updated." and edit page is rendered.
+# Update Successful : If the advertisement is successfully updated in the database then the "Your advertisement was successfully updated!" message is prompted and the user is redirected to the view_student_teams_path . 
 
+Scenario 3: Remove the advertisement.
+# We set the advertise_for_partner : False , comments_for_advertisement : nil when the user wants to set a new advertisement for partners in AssignmentTeam model. 
+# Remove Unsuccessful : If there is an error during removing the advertisement then the following error message is thrown "An error occurred and your advertisement was not removed." and the previous page is rendered.
+# Remove Successful : If the advertisement is successfully removed in the database then the "Your advertisement was successfully removed!" message is prompted and the user is redirected to the view_student_teams_path . 
 
 
