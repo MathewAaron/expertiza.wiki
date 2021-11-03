@@ -27,7 +27,9 @@ We have chosen to bring about this robustness of test by writing unit test and f
 
 Scenario 1: Creating a request to join a team.
 # The controller finds the team with the provided :id and then creates a new join team request. Change join_team_request.status = P. 
-If there was an error print message "
+
+Scenario 2: Decline a Join team request.
+# 
 
 
 = advertise_partner_controller.rb =
