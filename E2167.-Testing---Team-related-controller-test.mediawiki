@@ -61,3 +61,34 @@ Scenario 3: Remove the advertisement.
 # Remove Successful : If the advertisement is successfully removed in the database then the "Your advertisement was successfully removed!" message is prompted and the user is redirected to the view_student_teams_path . 
 [Flow diagram here]
 
+== student_teams_controller.rb ==
+
+Scenario 1: Set the variables for view 
+#If the current user is student and their User Ids match, then the following values are set:
+@send_invs, @received_invs,  @current_due_date, @users_on_waiting_list, @teammate_review_allowed
+# If the current user is not student or the User Ids do not match, then the return from method
+
+
+Scenario 2: Create Student teams
+# If team name is empty, flash an error message saying "Team name missing while creating team" and redirect to view_student_teams_path
+# If team name is not empty and team name already in use, "Team name being created was already in use" and redirect to view_student_teams_path
+# If team name is not empty and team name not in use, save team data, add logged in student to team and redirect to view_student_teams_path.
+
+Scenario 3: Update team name:
+# Find the team that should be updated.
+# If there are no matching teams, call team_created_successfully and redirect to view_student_teams_path
+# If there is exactly one match, then call team_created_successfully and redirect to view_student_teams_path
+# If there are more than one team, then show the following error message "Team name being updated to was already in use" and redirect to edit_student_teams_path
+
+Scenario 4: Remove team participants
+# Find the user who has to be removed.
+# Remove the user from team.
+# If the team does not have any more participants, remove the team record from database.
+# If the assignment has sign up sheet, then add the topic back ti topics pool or assign the topic to a new team from waitlist
+# Remove all the invitations sent and redirect to view_student_teams_path
+
+
+
+
+
+
