@@ -1,6 +1,7 @@
 __TOC__
 
 == Relevant links ==
+Github repo : https://github.com/MathewAaron/expertiza
 
 == About Expertiza ==
 [http://expertiza.ncsu.edu/ Expertiza] is an open source project based on [http://rubyonrails.org/ Ruby on Rails] framework.  It is a web based program that allows instructors to create and update/edit assignments/tasks, and then assigns them to students.  Students then can submit, edit, and update their assignments, as well as peer review other student's assignments.
@@ -34,6 +35,9 @@ Scenario 2: Decline a Join team request.
 Scenario 3: Check team status.
 # If team is full. Print error "This team is full".
 # If team.member is not empty, print "You are already a member of this team.".
+
+Scenario 4: Destroy team invitation.
+# Destroy the team invitation and redirect to join_team_requests_url.
 
 = advertise_partner_controller.rb =
 Scenario 1: Creating new advertisement for partners.
