@@ -64,8 +64,7 @@ Scenario 3: Remove the advertisement.
 == student_teams_controller.rb ==
 
 Scenario 1: Set the variables for view 
-#If the current user is student and their User Ids match, then the following values are set:
-@send_invs, @received_invs,  @current_due_date, @users_on_waiting_list, @teammate_review_allowed
+#If the current user is student and their User Ids match, then the following values are set: @send_invs, @received_invs,  @current_due_date, @users_on_waiting_list, @teammate_review_allowed
 # If the current user is not student or the User Ids do not match, then the return from method
 
 
